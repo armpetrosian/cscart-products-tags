@@ -1,0 +1,133 @@
+msgid ""
+msgstr "Project-Id-Version: tygh"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Code: ru\n"
+"Language-Name: Русский\n"
+
+msgctxt "Addons::name::product_tags"
+msgid "Бирки товаров"
+msgstr "Бирки товаров"
+
+msgctxt "Addons::description::product_tags"
+msgid "Модуль для управления бирками товаров с возможностью выбора покупателем"
+msgstr "Модуль для управления бирками товаров с возможностью выбора покупателем"
+
+msgctxt "Languages::product_tags.product_tags"
+msgid "Бирки товаров"
+msgstr "Бирки товаров"
+
+msgctxt "Languages::product_tags.add_tag"
+msgid "Добавить бирку"
+msgstr "Добавить бирку"
+
+msgctxt "Languages::product_tags.new_tag"
+msgid "Новая бирка"
+msgstr "Новая бирка"
+
+msgctxt "Languages::product_tags.tag_deleted"
+msgid "Бирка удалена"
+msgstr "Бирка удалена"
+
+msgctxt "Languages::product_tags.tags_deleted"
+msgid "Бирки удалены"
+msgstr "Бирки удалены"
+
+msgctxt "Languages::product_tags.tag_updated"
+msgid "Бирка обновлена"
+msgstr "Бирка обновлена"
+
+msgctxt "Languages::product_tags.tag_update_failed"
+msgid "Не удалось обновить бирку"
+msgstr "Не удалось обновить бирку"
+
+msgctxt "Languages::product_tags.statuses_updated"
+msgid "Статусы обновлены"
+msgstr "Статусы обновлены"
+
+msgctxt "Languages::product_tags.material"
+msgid "Материал"
+msgstr "Материал"
+
+msgctxt "Languages::product_tags.shape"
+msgid "Форма"
+msgstr "Форма"
+
+msgctxt "Languages::product_tags.size"
+msgid "Размер"
+msgstr "Размер"
+
+msgctxt "Languages::product_tags.length"
+msgid "Длина"
+msgstr "Длина"
+
+msgctxt "Languages::product_tags.width"
+msgid "Ширина"
+msgstr "Ширина"
+
+msgctxt "Languages::product_tags.characteristics"
+msgid "Характеристики"
+msgstr "Характеристики"
+
+msgctxt "Languages::product_tags.material_leather"
+msgid "Кожа"
+msgstr "Кожа"
+
+msgctxt "Languages::product_tags.material_plastic"
+msgid "Пластик"
+msgstr "Пластик"
+
+msgctxt "Languages::product_tags.material_cardboard"
+msgid "Картон"
+msgstr "Картон"
+
+msgctxt "Languages::product_tags.material_glass"
+msgid "Стекло"
+msgstr "Стекло"
+
+msgctxt "Languages::product_tags.material_metal"
+msgid "Металл"
+msgstr "Металл"
+
+msgctxt "Languages::product_tags.material_wood"
+msgid "Дерево"
+msgstr "Дерево"
+
+msgctxt "Languages::product_tags.shape_rectangle"
+msgid "Прямоугольник"
+msgstr "Прямоугольник"
+
+msgctxt "Languages::product_tags.shape_ellipse"
+msgid "Эллипс"
+msgstr "Эллипс"
+
+msgctxt "Languages::product_tags.shape_star"
+msgid "Звезда"
+msgstr "Звезда"
+
+msgctxt "Languages::product_tags.shape_ball"
+msgid "Шар"
+msgstr "Шар"
+
+msgctxt "Languages::product_tags.shape_triangle"
+msgid "Треугольник"
+msgstr "Треугольник"
+
+msgctxt "Languages::product_tags.shape_heart"
+msgid "Сердце"
+msgstr "Сердце"
+
+msgctxt "Languages::product_tags.allow_tags"
+msgid "Разрешить использовать бирки"
+msgstr "Разрешить использовать бирки"
+
+msgctxt "Languages::product_tags.allow_tags_description"
+msgid "Покупатели смогут выбрать бирку для этого товара"
+msgstr "Покупатели смогут выбрать бирку для этого товара"
+
+msgctxt "Languages::product_tags.select_tag"
+msgid "Выберите бирку"
+msgstr "Выберите бирку"
+
+msgctxt "Languages::product_tags.choose_tag"
+msgid "Выберите бирку"
+msgstr "Выберите бирку"

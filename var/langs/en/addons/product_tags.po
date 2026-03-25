@@ -1,0 +1,133 @@
+msgid ""
+msgstr "Project-Id-Version: tygh"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Code: en\n"
+"Language-Name: English\n"
+
+msgctxt "Addons::name::product_tags"
+msgid "Product Tags"
+msgstr "Product Tags"
+
+msgctxt "Addons::description::product_tags"
+msgid "Module for managing product tags with customer selection"
+msgstr "Module for managing product tags with customer selection"
+
+msgctxt "Languages::product_tags.product_tags"
+msgid "Product Tags"
+msgstr "Product Tags"
+
+msgctxt "Languages::product_tags.add_tag"
+msgid "Add Tag"
+msgstr "Add Tag"
+
+msgctxt "Languages::product_tags.new_tag"
+msgid "New Tag"
+msgstr "New Tag"
+
+msgctxt "Languages::product_tags.tag_deleted"
+msgid "Tag has been deleted"
+msgstr "Tag has been deleted"
+
+msgctxt "Languages::product_tags.tags_deleted"
+msgid "Tags have been deleted"
+msgstr "Tags have been deleted"
+
+msgctxt "Languages::product_tags.tag_updated"
+msgid "Tag has been updated"
+msgstr "Tag has been updated"
+
+msgctxt "Languages::product_tags.tag_update_failed"
+msgid "Failed to update tag"
+msgstr "Failed to update tag"
+
+msgctxt "Languages::product_tags.statuses_updated"
+msgid "Statuses have been updated"
+msgstr "Statuses have been updated"
+
+msgctxt "Languages::product_tags.material"
+msgid "Material"
+msgstr "Material"
+
+msgctxt "Languages::product_tags.shape"
+msgid "Shape"
+msgstr "Shape"
+
+msgctxt "Languages::product_tags.size"
+msgid "Size"
+msgstr "Size"
+
+msgctxt "Languages::product_tags.length"
+msgid "Length"
+msgstr "Length"
+
+msgctxt "Languages::product_tags.width"
+msgid "Width"
+msgstr "Width"
+
+msgctxt "Languages::product_tags.characteristics"
+msgid "Characteristics"
+msgstr "Characteristics"
+
+msgctxt "Languages::product_tags.material_leather"
+msgid "Leather"
+msgstr "Leather"
+
+msgctxt "Languages::product_tags.material_plastic"
+msgid "Plastic"
+msgstr "Plastic"
+
+msgctxt "Languages::product_tags.material_cardboard"
+msgid "Cardboard"
+msgstr "Cardboard"
+
+msgctxt "Languages::product_tags.material_glass"
+msgid "Glass"
+msgstr "Glass"
+
+msgctxt "Languages::product_tags.material_metal"
+msgid "Metal"
+msgstr "Metal"
+
+msgctxt "Languages::product_tags.material_wood"
+msgid "Wood"
+msgstr "Wood"
+
+msgctxt "Languages::product_tags.shape_rectangle"
+msgid "Rectangle"
+msgstr "Rectangle"
+
+msgctxt "Languages::product_tags.shape_ellipse"
+msgid "Ellipse"
+msgstr "Ellipse"
+
+msgctxt "Languages::product_tags.shape_star"
+msgid "Star"
+msgstr "Star"
+
+msgctxt "Languages::product_tags.shape_ball"
+msgid "Ball"
+msgstr "Ball"
+
+msgctxt "Languages::product_tags.shape_triangle"
+msgid "Triangle"
+msgstr "Triangle"
+
+msgctxt "Languages::product_tags.shape_heart"
+msgid "Heart"
+msgstr "Heart"
+
+msgctxt "Languages::product_tags.allow_tags"
+msgid "Allow product tags"
+msgstr "Allow product tags"
+
+msgctxt "Languages::product_tags.allow_tags_description"
+msgid "Customers will be able to select a tag for this product"
+msgstr "Customers will be able to select a tag for this product"
+
+msgctxt "Languages::product_tags.select_tag"
+msgid "Select tag"
+msgstr "Select tag"
+
+msgctxt "Languages::product_tags.choose_tag"
+msgid "Choose a tag"
+msgstr "Choose a tag"
