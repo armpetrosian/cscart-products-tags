@@ -1,0 +1,79 @@
+/* Модуль «Бирки товаров» */
+
+.ty-product-tags {
+    margin: 15px 0;
+    padding: 15px;
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+    background: #f9f9f9;
+
+    &__control {
+        margin-bottom: 0;
+    }
+
+    &__select {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    &__details {
+        margin-top: 15px;
+        padding: 15px;
+        border-radius: 4px;
+        background: #fff;
+
+        &--hidden {
+            display: none;
+        }
+    }
+}
+
+.ty-product-tag-info {
+    &__image {
+        margin-bottom: 10px;
+    }
+
+    &__img {
+        max-width: 100%;
+        width: 300px;
+        height: auto;
+        border-radius: 4px;
+    }
+
+    &__name {
+        font-weight: bold;
+    }
+
+    &__description {
+        margin-top: 5px;
+        color: #666;
+        white-space: pre-line;
+    }
+
+    &__specs {
+        margin: 8px 0 0;
+        padding: 0;
+        list-style: none;
+
+        li {
+            padding: 2px 0;
+        }
+    }
+
+    &__label {
+        color: #888;
+    }
+}
+
+.ty-product-tags-selected {
+    margin-top: 5px;
+    font-size: 90%;
+
+    &__label {
+        font-weight: bold;
+    }
+
+    .ty-product-tag-info__specs {
+        margin-top: 2px;
+    }
+}

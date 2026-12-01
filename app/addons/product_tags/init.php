@@ -3,18 +3,19 @@
  *                                                                          *
  *   (c) 2024 Product Tags Module                                          *
  *                                                                          *
- *   This is commercial software, only users who have purchased a valid    *
- *   license and accept to the terms of the License Agreement can install  *
- *   and use this program.                                                 *
- *                                                                          *
  ****************************************************************************
  * PLEASE READ THE FULL TEXT OF THE SOFTWARE LICENSE AGREEMENT IN THE      *
  * "copyright.txt" FILE PROVIDED WITH THIS DISTRIBUTION PACKAGE.           *
  ****************************************************************************/
 
-use Tygh\Registry;
-
 if (!defined('BOOTSTRAP')) { die('Access denied'); }
 
-// Регистрация типов объектов для загрузки изображений
-fn_register_image_type('product_tag', 'product_tags', 'M');
+fn_register_hooks(
+    // Витрина: подгружаем бирки в данные товара (страница товара, быстрый просмотр, AJAX-перезагрузка опций)
+    'get_product_data_post',
+    'gather_additional_product_data_post',
+    // Корзина: проверяем выбранную бирку и сохраняем её снимок в extra товара
+    'pre_add_to_cart',
+    // Один товар с разными бирками — разные позиции корзины
+    'generate_cart_id'
+);

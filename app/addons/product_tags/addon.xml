@@ -1,68 +1,42 @@
 <?xml version="1.0"?>
-<addon scheme="4.0">
+<addon scheme="3.0">
     <id>product_tags</id>
-    <version>1.0.0</version>
-    <priority>100500</priority>
+    <version>1.1.0</version>
+    <priority>1000</priority>
     <position>0</position>
     <status>active</status>
-    <auto_install>MULTIVENDOR,ULTIMATE</auto_install>
-    
-    <name>Бирки товаров</name>
-    <description>Модуль для управления бирками товаров с возможностью выбора покупателем</description>
-    
     <default_language>ru</default_language>
-    
-    <translations>
-        <item for="name" lang="en">Product Tags</item>
-        <item for="description" lang="en">Module for managing product tags with customer selection</item>
-    </translations>
-    
+    <auto_install>MULTIVENDOR,ULTIMATE</auto_install>
+
     <settings edition_type="ROOT,ULT:VENDOR">
         <sections>
             <section id="general">
-                <name>Общие настройки</name>
-                <translations>
-                    <item for="name" lang="en">General settings</item>
-                </translations>
-                
                 <items>
                     <item id="enable_tags">
-                        <name>Включить бирки товаров</name>
                         <type>checkbox</type>
                         <default_value>Y</default_value>
-                        <translations>
-                            <item for="name" lang="en">Enable product tags</item>
-                        </translations>
                     </item>
-                    
                     <item id="show_tag_image">
-                        <name>Показывать изображение бирки</name>
                         <type>checkbox</type>
                         <default_value>Y</default_value>
-                        <translations>
-                            <item for="name" lang="en">Show tag image</item>
-                        </translations>
                     </item>
-                    
                     <item id="show_tag_description">
-                        <name>Показывать описание бирки</name>
                         <type>checkbox</type>
                         <default_value>Y</default_value>
-                        <translations>
-                            <item for="name" lang="en">Show tag description</item>
-                        </translations>
                     </item>
-                    
                     <item id="show_tag_characteristics">
-                        <name>Показывать характеристики бирки</name>
                         <type>checkbox</type>
                         <default_value>Y</default_value>
-                        <translations>
-                            <item for="name" lang="en">Show tag characteristics</item>
-                        </translations>
                     </item>
                 </items>
             </section>
         </sections>
     </settings>
+
+    <!-- Таблицы и поле в ?:products создаются/удаляются функциями из func.php:
+         так установка идемпотентна и не падает при повторной установке. -->
+    <functions>
+        <item for="install">fn_product_tags_install</item>
+        <item for="uninstall">fn_product_tags_uninstall</item>
+    </functions>
 </addon>

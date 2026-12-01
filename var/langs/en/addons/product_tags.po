@@ -1,48 +1,76 @@
 msgid ""
 msgstr "Project-Id-Version: tygh"
 "Content-Type: text/plain; charset=UTF-8\n"
-"Language-Code: en\n"
-"Language-Name: English\n"
+"Language-Team: English\n"
+"Language: en\n"
 
 msgctxt "Addons::name::product_tags"
 msgid "Product Tags"
 msgstr "Product Tags"
 
 msgctxt "Addons::description::product_tags"
-msgid "Module for managing product tags with customer selection"
-msgstr "Module for managing product tags with customer selection"
+msgid "Product tags that customers can choose when buying a product"
+msgstr "Product tags that customers can choose when buying a product"
+
+msgctxt "SettingsSections::product_tags::general"
+msgid "General"
+msgstr "General"
+
+msgctxt "SettingsOptions::product_tags::enable_tags"
+msgid "Enable tag selection on the storefront"
+msgstr "Enable tag selection on the storefront"
+
+msgctxt "SettingsOptions::product_tags::show_tag_image"
+msgid "Show tag image"
+msgstr "Show tag image"
+
+msgctxt "SettingsOptions::product_tags::show_tag_description"
+msgid "Show tag description"
+msgstr "Show tag description"
+
+msgctxt "SettingsOptions::product_tags::show_tag_characteristics"
+msgid "Show tag characteristics (size, material, shape)"
+msgstr "Show tag characteristics (size, material, shape)"
+
+msgctxt "Languages::product_tags"
+msgid "Product tags"
+msgstr "Product tags"
+
+msgctxt "Languages::product_tags_menu_description"
+msgid "Manage tags that customers can choose for products"
+msgstr "Manage tags that customers can choose for products"
 
 msgctxt "Languages::product_tags.product_tags"
-msgid "Product Tags"
-msgstr "Product Tags"
+msgid "Product tags"
+msgstr "Product tags"
 
 msgctxt "Languages::product_tags.add_tag"
-msgid "Add Tag"
-msgstr "Add Tag"
+msgid "Add tag"
+msgstr "Add tag"
 
 msgctxt "Languages::product_tags.new_tag"
-msgid "New Tag"
-msgstr "New Tag"
+msgid "New tag"
+msgstr "New tag"
 
-msgctxt "Languages::product_tags.tag_deleted"
-msgid "Tag has been deleted"
-msgstr "Tag has been deleted"
-
-msgctxt "Languages::product_tags.tags_deleted"
-msgid "Tags have been deleted"
-msgstr "Tags have been deleted"
+msgctxt "Languages::product_tags.tag_created"
+msgid "The tag has been created"
+msgstr "The tag has been created"
 
 msgctxt "Languages::product_tags.tag_updated"
-msgid "Tag has been updated"
-msgstr "Tag has been updated"
+msgid "The tag has been updated"
+msgstr "The tag has been updated"
+
+msgctxt "Languages::product_tags.tag_deleted"
+msgid "The tag has been deleted"
+msgstr "The tag has been deleted"
+
+msgctxt "Languages::product_tags.tags_deleted"
+msgid "The selected tags have been deleted"
+msgstr "The selected tags have been deleted"
 
 msgctxt "Languages::product_tags.tag_update_failed"
-msgid "Failed to update tag"
-msgstr "Failed to update tag"
-
-msgctxt "Languages::product_tags.statuses_updated"
-msgid "Statuses have been updated"
-msgstr "Statuses have been updated"
+msgid "The tag could not be saved"
+msgstr "The tag could not be saved"
 
 msgctxt "Languages::product_tags.material"
 msgid "Material"
@@ -64,9 +92,9 @@ msgctxt "Languages::product_tags.width"
 msgid "Width"
 msgstr "Width"
 
-msgctxt "Languages::product_tags.characteristics"
-msgid "Characteristics"
-msgstr "Characteristics"
+msgctxt "Languages::product_tags.mm"
+msgid "mm"
+msgstr "mm"
 
 msgctxt "Languages::product_tags.material_leather"
 msgid "Leather"
@@ -121,13 +149,37 @@ msgid "Allow product tags"
 msgstr "Allow product tags"
 
 msgctxt "Languages::product_tags.allow_tags_description"
-msgid "Customers will be able to select a tag for this product"
-msgstr "Customers will be able to select a tag for this product"
+msgid "Customers will be able to choose a tag for this product"
+msgstr "Customers will be able to choose a tag for this product"
 
 msgctxt "Languages::product_tags.select_tag"
-msgid "Select tag"
-msgstr "Select tag"
+msgid "Product tag"
+msgstr "Product tag"
 
-msgctxt "Languages::product_tags.choose_tag"
-msgid "Choose a tag"
-msgstr "Choose a tag"
+msgctxt "Languages::product_tags.no_tag"
+msgid "Without a tag"
+msgstr "Without a tag"
+
+msgctxt "Languages::product_tags.selected_tag"
+msgid "Tag"
+msgstr "Tag"
+
+msgctxt "Languages::product_tags.error_name_required"
+msgid "Enter the tag name"
+msgstr "Enter the tag name"
+
+msgctxt "Languages::product_tags.error_name_too_long"
+msgid "The tag name must not exceed 255 characters"
+msgstr "The tag name must not exceed 255 characters"
+
+msgctxt "Languages::product_tags.error_invalid_size"
+msgid "[field]: enter a non-negative number"
+msgstr "[field]: enter a non-negative number"
+
+msgctxt "Languages::product_tags.error_invalid_material"
+msgid "Select a material from the list"
+msgstr "Select a material from the list"
+
+msgctxt "Languages::product_tags.error_invalid_shape"
+msgid "Select a shape from the list"
+msgstr "Select a shape from the list"

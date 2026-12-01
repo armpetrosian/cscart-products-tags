@@ -1,0 +1,42 @@
+# Локальное окружение для разработки и тестирования модуля product_tags.
+# CS-Cart распаковывается в docker/cscart/ (папка в .gitignore),
+# файлы модуля монтируются из репозитория — правки видны сразу.
+
+services:
+  web:
+    build:
+      context: .
+      args:
+        PHP_VERSION: "8.1"
+    container_name: cscart_web
+    ports:
+      - "8080:80"
+    depends_on:
+      - db
+    volumes:
+      - ./cscart:/var/www/html
+      # --- файлы модуля ---
+      - ../app/addons/product_tags:/var/www/html/app/addons/product_tags
+      - ../design/backend/templates/addons/product_tags:/var/www/html/design/backend/templates/addons/product_tags
+      - ../design/themes/responsive/templates/addons/product_tags:/var/www/html/design/themes/responsive/templates/addons/product_tags
+      - ../design/themes/responsive/css/addons/product_tags:/var/www/html/design/themes/responsive/css/addons/product_tags
+      - ../js/addons/product_tags:/var/www/html/js/addons/product_tags
+      - ../var/langs/en/addons/product_tags.po:/var/www/html/var/langs/en/addons/product_tags.po
+      - ../var/langs/ru/addons/product_tags.po:/var/www/html/var/langs/ru/addons/product_tags.po
+
+  db:
+    image: mysql:8.0
+    container_name: cscart_db
+    command: --character-set-server=utf8mb4 --collation-server=utf8mb4_unicode_ci
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: cscart
+      MYSQL_USER: cscart
+      MYSQL_PASSWORD: cscart
+    ports:
+      - "3307:3306"   # 3306 на хосте занят локальным MySQL
+    volumes:
+      - db_data:/var/lib/mysql
+
+volumes:
+  db_data:

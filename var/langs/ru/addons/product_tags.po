@@ -1,133 +1,185 @@
 msgid ""
 msgstr "Project-Id-Version: tygh"
 "Content-Type: text/plain; charset=UTF-8\n"
-"Language-Code: ru\n"
-"Language-Name: Русский\n"
+"Language-Team: Русский\n"
+"Language: ru\n"
 
 msgctxt "Addons::name::product_tags"
-msgid "Бирки товаров"
+msgid "Product Tags"
 msgstr "Бирки товаров"
 
 msgctxt "Addons::description::product_tags"
-msgid "Модуль для управления бирками товаров с возможностью выбора покупателем"
-msgstr "Модуль для управления бирками товаров с возможностью выбора покупателем"
+msgid "Product tags that customers can choose when buying a product"
+msgstr "Бирки товаров с возможностью выбора покупателем при покупке"
+
+msgctxt "SettingsSections::product_tags::general"
+msgid "General"
+msgstr "Общие"
+
+msgctxt "SettingsOptions::product_tags::enable_tags"
+msgid "Enable tag selection on the storefront"
+msgstr "Включить выбор бирок на витрине"
+
+msgctxt "SettingsOptions::product_tags::show_tag_image"
+msgid "Show tag image"
+msgstr "Показывать изображение бирки"
+
+msgctxt "SettingsOptions::product_tags::show_tag_description"
+msgid "Show tag description"
+msgstr "Показывать описание бирки"
+
+msgctxt "SettingsOptions::product_tags::show_tag_characteristics"
+msgid "Show tag characteristics (size, material, shape)"
+msgstr "Показывать характеристики бирки (размер, материал, форма)"
+
+msgctxt "Languages::product_tags"
+msgid "Product tags"
+msgstr "Бирки товаров"
+
+msgctxt "Languages::product_tags_menu_description"
+msgid "Manage tags that customers can choose for products"
+msgstr "Управление бирками, которые покупатели могут выбрать для товара"
 
 msgctxt "Languages::product_tags.product_tags"
-msgid "Бирки товаров"
+msgid "Product tags"
 msgstr "Бирки товаров"
 
 msgctxt "Languages::product_tags.add_tag"
-msgid "Добавить бирку"
+msgid "Add tag"
 msgstr "Добавить бирку"
 
 msgctxt "Languages::product_tags.new_tag"
-msgid "Новая бирка"
+msgid "New tag"
 msgstr "Новая бирка"
 
+msgctxt "Languages::product_tags.tag_created"
+msgid "The tag has been created"
+msgstr "Бирка создана"
+
+msgctxt "Languages::product_tags.tag_updated"
+msgid "The tag has been updated"
+msgstr "Бирка сохранена"
+
 msgctxt "Languages::product_tags.tag_deleted"
-msgid "Бирка удалена"
+msgid "The tag has been deleted"
 msgstr "Бирка удалена"
 
 msgctxt "Languages::product_tags.tags_deleted"
-msgid "Бирки удалены"
-msgstr "Бирки удалены"
-
-msgctxt "Languages::product_tags.tag_updated"
-msgid "Бирка обновлена"
-msgstr "Бирка обновлена"
+msgid "The selected tags have been deleted"
+msgstr "Выбранные бирки удалены"
 
 msgctxt "Languages::product_tags.tag_update_failed"
-msgid "Не удалось обновить бирку"
-msgstr "Не удалось обновить бирку"
-
-msgctxt "Languages::product_tags.statuses_updated"
-msgid "Статусы обновлены"
-msgstr "Статусы обновлены"
+msgid "The tag could not be saved"
+msgstr "Не удалось сохранить бирку"
 
 msgctxt "Languages::product_tags.material"
-msgid "Материал"
+msgid "Material"
 msgstr "Материал"
 
 msgctxt "Languages::product_tags.shape"
-msgid "Форма"
+msgid "Shape"
 msgstr "Форма"
 
 msgctxt "Languages::product_tags.size"
-msgid "Размер"
+msgid "Size"
 msgstr "Размер"
 
 msgctxt "Languages::product_tags.length"
-msgid "Длина"
+msgid "Length"
 msgstr "Длина"
 
 msgctxt "Languages::product_tags.width"
-msgid "Ширина"
+msgid "Width"
 msgstr "Ширина"
 
-msgctxt "Languages::product_tags.characteristics"
-msgid "Характеристики"
-msgstr "Характеристики"
+msgctxt "Languages::product_tags.mm"
+msgid "mm"
+msgstr "мм"
 
 msgctxt "Languages::product_tags.material_leather"
-msgid "Кожа"
+msgid "Leather"
 msgstr "Кожа"
 
 msgctxt "Languages::product_tags.material_plastic"
-msgid "Пластик"
+msgid "Plastic"
 msgstr "Пластик"
 
 msgctxt "Languages::product_tags.material_cardboard"
-msgid "Картон"
+msgid "Cardboard"
 msgstr "Картон"
 
 msgctxt "Languages::product_tags.material_glass"
-msgid "Стекло"
+msgid "Glass"
 msgstr "Стекло"
 
 msgctxt "Languages::product_tags.material_metal"
-msgid "Металл"
+msgid "Metal"
 msgstr "Металл"
 
 msgctxt "Languages::product_tags.material_wood"
-msgid "Дерево"
+msgid "Wood"
 msgstr "Дерево"
 
 msgctxt "Languages::product_tags.shape_rectangle"
-msgid "Прямоугольник"
+msgid "Rectangle"
 msgstr "Прямоугольник"
 
 msgctxt "Languages::product_tags.shape_ellipse"
-msgid "Эллипс"
+msgid "Ellipse"
 msgstr "Эллипс"
 
 msgctxt "Languages::product_tags.shape_star"
-msgid "Звезда"
+msgid "Star"
 msgstr "Звезда"
 
 msgctxt "Languages::product_tags.shape_ball"
-msgid "Шар"
+msgid "Ball"
 msgstr "Шар"
 
 msgctxt "Languages::product_tags.shape_triangle"
-msgid "Треугольник"
+msgid "Triangle"
 msgstr "Треугольник"
 
 msgctxt "Languages::product_tags.shape_heart"
-msgid "Сердце"
+msgid "Heart"
 msgstr "Сердце"
 
 msgctxt "Languages::product_tags.allow_tags"
-msgid "Разрешить использовать бирки"
+msgid "Allow product tags"
 msgstr "Разрешить использовать бирки"
 
 msgctxt "Languages::product_tags.allow_tags_description"
-msgid "Покупатели смогут выбрать бирку для этого товара"
+msgid "Customers will be able to choose a tag for this product"
 msgstr "Покупатели смогут выбрать бирку для этого товара"
 
 msgctxt "Languages::product_tags.select_tag"
-msgid "Выберите бирку"
-msgstr "Выберите бирку"
+msgid "Product tag"
+msgstr "Бирка"
 
-msgctxt "Languages::product_tags.choose_tag"
-msgid "Выберите бирку"
-msgstr "Выберите бирку"
+msgctxt "Languages::product_tags.no_tag"
+msgid "Without a tag"
+msgstr "Без бирки"
+
+msgctxt "Languages::product_tags.selected_tag"
+msgid "Tag"
+msgstr "Бирка"
+
+msgctxt "Languages::product_tags.error_name_required"
+msgid "Enter the tag name"
+msgstr "Укажите название бирки"
+
+msgctxt "Languages::product_tags.error_name_too_long"
+msgid "The tag name must not exceed 255 characters"
+msgstr "Название бирки не должно превышать 255 символов"
+
+msgctxt "Languages::product_tags.error_invalid_size"
+msgid "[field]: enter a non-negative number"
+msgstr "[field]: укажите неотрицательное число"
+
+msgctxt "Languages::product_tags.error_invalid_material"
+msgid "Select a material from the list"
+msgstr "Выберите материал из списка"
+
+msgctxt "Languages::product_tags.error_invalid_shape"
+msgid "Select a shape from the list"
+msgstr "Выберите форму из списка"
